@@ -1,7 +1,7 @@
 Questa è il Wiki, qui potrai trovare quello che cerchi.
 
 **Come collaborare:**
-* Lista dipendenze
+* [Lista dipendenze](https://github.com/BugBusterSWE/Chronos/wiki/Lista-dipendenze)
 * Configurare WebStorm
 * Stile del codice e nomi
 
