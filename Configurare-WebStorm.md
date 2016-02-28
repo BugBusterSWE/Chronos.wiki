@@ -19,6 +19,13 @@ e nel campo `JavaScript file` inserite: `src/app.js`.
 In questo modo quando lancerete il progetto si avvierà nel modo corretto.
 
 ### Includere i moduli di Node.js
-TSC non riconosce i moduli di Node.js, visti come variabili non dichiarate. Se è necessario usare dei moduli di Node.js bisogna includerli nel progetto attuale. 
+TSC non riconosce i tipi di Node.js dando un errore in fase di compilazione. Se è necessario usare dei moduli di Node.js bisogna includerli nel progetto attuale dando il comando nella **root di Chronos**:
 
-Per prima cosa è necessario installare il pachetto 
+`typings install node --ambient`
+
+si creerà una cartella `typings` in cui verranno messe le definizioni dei framework interessati. Nel nostro caso, il file `node.d.ts` contiene tutti i tipi che servono. Per includerli basta referenziarli tramite l'opportuna sintassi TypeScript:
+
+`/// <reference path="../typings/main/ambient/node/node.d.ts" />`
+
+la path fa riferimento alla posizione `src/app.js`.
+
