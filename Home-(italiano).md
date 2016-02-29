@@ -6,7 +6,7 @@ Questa è il Wiki, qui potrai trovare quello che cerchi.
 * Stile del codice e nomi
 
 **Come usare Chronos:**
-* Da terminale
+* [Da terminale](https://github.com/BugBusterSWE/Chronos/wiki/Usare-Chronos-da-Terminale)
 * Da GUI 
 
 **Come creare un plugin**
