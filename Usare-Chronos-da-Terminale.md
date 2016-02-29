@@ -4,7 +4,7 @@ Una volta spostati nella **root di Chronos** per eseguirlo è sufficiente dare i
 
 Dove `CMD` può essere la rappresentazione del comando: **download**, **remove**, **run** ed **update**.
 
-Ogni riferimento all'`url` del repo GitHub è da intendere l'indirizzo **ssh**.
+Ogni riferimento all'`url` del repo GitHub è da intendere l'indirizzo **ssh** o **https**.
 
 #### Download `-d URL`
 * `URL` - indirizzo del repo GitHub
