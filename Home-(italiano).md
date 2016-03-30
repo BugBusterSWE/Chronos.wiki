@@ -1,7 +1,7 @@
 Questa è il Wiki, qui potrai trovare quello che cerchi.
 
 **Installazione**
-* [Lista dipendenze](https://github.com/BugBusterSWE/Chronos/wiki/Lista-dipendenze)
+* [Passi guidati](https://github.com/BugBusterSWE/Chronos/wiki/Passi-guidati)
 
 **Come usare Chronos:**
 * [Da terminale](https://github.com/BugBusterSWE/Chronos/wiki/Usare-Chronos-da-Terminale)
@@ -11,5 +11,6 @@ Questa è il Wiki, qui potrai trovare quello che cerchi.
 * Creare un modulo
 
 **Come collaborare:**
+* [Lista dipendenze](https://github.com/BugBusterSWE/Chronos/wiki/Lista-dipendenze)
 * [Configurare WebStorm](https://github.com/BugBusterSWE/Chronos/wiki/Configurare-WebStorm)
 * Stile del codice e nomi
