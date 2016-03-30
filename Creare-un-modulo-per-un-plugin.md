@@ -18,3 +18,5 @@ exports.main = function ( params ) {
 ```
 
 Eccellente! Avete creato un modulo che può essere usato sia da terminale sia da interfaccia grafica.
+
+Faccio presente che potete usare la directory del modulo come normale spazio di lavoro. Perciò potete creare altri file **.js**, definire nuovi package e cosi via. Stesso discorso vale per **index.js**, l'importante è che sia esportato l'attributo **main**.
