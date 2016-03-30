@@ -3,7 +3,9 @@ Un plugin di Chronos è semplicemente un **repository Github** con la seguente s
 plugin
 |--modules
    |--module1
+      |--index.js
    |--module2
+      |--index.js
    ...
 ```
 
