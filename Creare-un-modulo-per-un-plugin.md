@@ -1,12 +1,3 @@
-## Avvertenze
-Ogni modulo è da considerare come un programma a sestante in quanto sono viste come unità logiche distinte senza nessuna relazione con il plugin.
-
-Inoltre, a differenza degli script per l'interfaccia, i moduli vengono eseguiti tramite [Node.js](https://nodejs.org/en/), quindi possono usare tutti i **framework** connessi e possono essere lanciati **senza** l'uso della GUI in modo da massimizzare il riuso del codice.
-
-Queste ne consegue che i moduli sono **molto più potenti** ma **non possono** in alcun modo manipolare o riferirsi ad elementi della grafica.
-
-Una buona pratica quindi è di pensare con **attenzione** cosa può essere un modulo e i parametri per interfacciarsi con l'utilizzatore.
-
 ## Creare un modulo
 Come si è potuto notare nella pagina [Struttura](https://github.com/BugBusterSWE/Chronos/wiki/Struttura-di-un-plugin) in ogni plugin è presente la cartella **modules** dove devono essere inseriti i moduli creati.
 
@@ -22,3 +13,12 @@ exports.main = function ( params ) {
 Eccellente! Avete creato un modulo che può essere usato sia da terminale sia da interfaccia grafica.
 
 Faccio presente che potete usare la directory del modulo come normale spazio di lavoro. Perciò potete creare altri file **.js**, definire nuovi package e cosi via. Stesso discorso vale per **index.js**, l'importante è che sia esportato e definito l'attributo **main**.
+
+## Avvertenze
+Ogni modulo è da considerare come un programma a sestante in quanto sono viste come unità logiche distinte senza nessuna relazione con il plugin.
+
+Inoltre, a differenza degli script per l'interfaccia, i moduli vengono eseguiti tramite [Node.js](https://nodejs.org/en/), quindi possono usare tutti i **framework** connessi e possono essere lanciati **senza** l'uso della GUI in modo da massimizzare il riuso del codice.
+
+Queste ne consegue che i moduli sono **molto più potenti** ma **non possono** in alcun modo manipolare o riferirsi ad elementi della grafica.
+
+Una buona pratica quindi è di pensare con **attenzione** cosa può essere un modulo e i parametri per interfacciarsi con l'utilizzatore.
