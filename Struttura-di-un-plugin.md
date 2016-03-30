@@ -9,4 +9,6 @@ plugin
 
 Questa struttura è **obbligatoria** in quanto in fase di esecuzione viene usata per permettere la corretta esecuzione del plugin.
 
+La scelta di vederlo come un repo è per separare lo sviluppo di Chronos con i suoi plugin.
+
  
