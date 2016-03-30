@@ -1,7 +1,7 @@
 ### Avvertenze
 Ogni modulo è da considerare come un programma a sestante in quanto sono viste come unità logiche distinte senza nessuna relazione con il plugin.
 
-Inoltre, a differenza di altri script, i moduli possono essere lanciati senza l'uso della GUI in modo da massimizzare il riuso del codice. Queste consegue che i moduli non possono in alcun modo manipolare o riferirsi ad elementi della grafica.
+Inoltre, a differenza di altri script, i moduli possono essere lanciati senza l'uso della GUI in modo da massimizzare il riuso del codice. Queste ne consegue che i moduli non possono in alcun modo manipolare o riferirsi ad elementi della grafica.
 
 Una buona pratica quindi è di pensare con **attenzione** cosa può essere un modulo e i parametri per interfacciarsi con l'utilizzatore.
 
