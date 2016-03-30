@@ -5,7 +5,7 @@ Questa è il Wiki, qui potrai trovare quello che cerchi.
 
 **Come usare Chronos:**
 * [Da terminale](https://github.com/BugBusterSWE/Chronos/wiki/Usare-Chronos-da-Terminale)
-* Da GUI 
+* [Da GUI](https://github.com/BugBusterSWE/Chronos/wiki/Usare-Chronos-da-GUI) 
 
 **Come creare un plugin**
 * Creare un modulo
