@@ -1,4 +1,3 @@
-# Procedura passo per passo per installare Chronos
 ### Download
 Scaricare Chronos clonando il repository, per ssh o https dando:
 * **HTTPS**: `git clone https://github.com/BugBusterSWE/Chronos.git` 
