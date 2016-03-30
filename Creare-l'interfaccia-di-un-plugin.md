@@ -42,7 +42,7 @@ function print() {
 ## Consiglio
 Per evitare di trovarvi inondati di file di script nella root del plugin vi consigliamo di raccoglierli tutti ed inserirli in una cartella **scripts** dove invocarli.
 
-La struttura completa di un plugin diventerebbe:
+La struttura **completa** di un plugin diventerebbe:
 ```
 plugin
 |--modules
