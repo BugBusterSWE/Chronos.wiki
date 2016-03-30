@@ -20,7 +20,6 @@ Faccio presente che potete usare la directory del modulo come normale spazio di 
 Ogni modulo è da considerare come un programma a sestante in quanto sono viste come unità logiche distinte senza nessuna relazione con il plugin.
 
 Inoltre, a differenza degli script per l'interfaccia, i moduli possono essere lanciati **senza** l'uso della GUI in modo da massimizzare il riuso del codice.
-
 Queste ne consegue che i moduli sono **molto più versatili** ma **non possono** in alcun modo manipolare o riferirsi ad elementi della grafica.
 
-Una buona pratica quindi è di pensare con **attenzione** cosa può essere un modulo e i parametri per interfacciarsi con l'utilizzatore.
+Una buona pratica quindi è di pensare con **attenzione** cosa può essere un modulo, i parametri per interfacciarsi con l'utilizzatore ed usare le utility di [Node.js](https://nodejs.org/) **esclusivamente** nei moduli cosi da mantenere una struttura globale **client-server**.
