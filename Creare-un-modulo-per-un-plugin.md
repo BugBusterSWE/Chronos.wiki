@@ -12,7 +12,7 @@ Per prima cosa date un nome al vostro modulo creando una **cartella** con il nom
 
 Ogni modulo deve avere al suo interno il file **index.js** dove viene definita la funzione **main** scrivendo:
 ```javascript
-exports.main = function( params ) {
+exports.main = function ( params ) {
    // Body of function
 }
 ```
