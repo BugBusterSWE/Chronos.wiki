@@ -16,13 +16,13 @@ plugin
 dove **index.html** contiene la definizione dell'interfaccia da visualizzare.
  
 Ci sono alcune **restrizioni** che vanno tenute in considerazione:
-* Deve essere immediatamente definita **solo** la struttura del `<body>` senza specificarne il tag
+* Deve essere immediatamente definita **solo** la struttura del `<body>` senza specificarne il tag.
 ```html
 <!-- Esempio dimostrativo -->
 <div id="titolo"> Titolo del mio plugin </div>
 <div id="sottotitolo"> Sottotitolo del mio plugin </div>
 ```
-* **Non** è possibile definire script nelle pagine .html, per poterli includere usare il tag `<script>`
+* **Non** è possibile definire script nelle pagine .html, per poterli includere usare il tag `<script>`.
 ```javascript
 // File app.js
 function print() {
@@ -37,7 +37,7 @@ function print() {
   <button onclick="print()"></button>
 </div>
 ```
-* **Nell'attuale versione** non è ancora possibile inserire file `.css` propri in quanto impedirebbero il **look and feel** con il tema di base di Chronos e con gli altri plugin. E' stato deciso di utilizzare le regole di [Bootstrap](http://getbootstrap.com/), dove nella sezione [css](http://getbootstrap.com/css/) troverete tutti i dettagli
+* **Nell'attuale versione** non è ancora possibile inserire file `.css` propri in quanto impedirebbero il **look and feel** con il tema di base di Chronos e con gli altri plugin. E' stato deciso di utilizzare le regole di [Bootstrap](http://getbootstrap.com/), dove nella sezione [css](http://getbootstrap.com/css/) troverete tutti i dettagli.
 
 ## Consiglio
 Per evitare di trovarvi inondati di file di script nella root del plugin vi consigliamo di raccoglierli tutti ed inserirli in una cartella **scripts** dove invocarli.
