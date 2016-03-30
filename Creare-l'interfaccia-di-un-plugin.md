@@ -1,4 +1,4 @@
-Se volete fornire con il vostro plugin non solo moduli di varia utilità ma anche un'interfaccia grafica che gli usi, in questa sezione spiegheremo come farlo.
+Se volete fornire con il vostro plugin non solo moduli di varia utilità ma anche un'interfaccia grafica in questa sezione spiegheremo come farlo.
 
 ## Scrivere l'interfaccia
 Esattamente come Chronos, l'interfaccia grafica dei vostri plugin potrà essere scritta con le tecnologie che amiamo tanto: **HTML5**, **CSS3**, **JavaScript**, tutto questo grazie alle potenti funzionalità offerte da [Electron](http://electron.atom.io/).
