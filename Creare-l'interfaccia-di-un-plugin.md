@@ -37,7 +37,7 @@ function print() {
   <button onclick="print()"></button>
 </div>
 ```
-* **Nell'attuale versione** non è ancora possibile inserire file `.css` propri in quanto impedirebbero il **look and feel** con il tema di base di Chronos e con gli altri plugin. E' stato deciso di utilizzare le regole di [Bootstrap](http://getbootstrap.com/), dove nella sezione [css](http://getbootstrap.com/css/) troverete tutti i dettagli.
+* **Nell'attuale versione** non è ancora possibile inserire file `.css` propri in quanto impedirebbero il **look and feel** con il tema di base di Chronos e gli altri plugin. E' stato deciso di utilizzare le regole di [Bootstrap](http://getbootstrap.com/), dove nella sezione [css](http://getbootstrap.com/css/) troverete tutti i dettagli.
 
 ## Consiglio
 Per evitare di trovarvi inondati di file di script nella root del plugin vi consigliamo di raccoglierli tutti ed inserirli in una cartella **scripts** dove invocarli.
