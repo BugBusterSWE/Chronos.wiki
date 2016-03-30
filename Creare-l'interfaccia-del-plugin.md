@@ -56,7 +56,7 @@ plugin
 |--index.html
 ```
 
-e gli invocate dando:
+e gli includete dando:
 ```html
 <script src="script/mio_script.js"></script>
 ```
