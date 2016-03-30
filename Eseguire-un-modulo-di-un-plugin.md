@@ -31,7 +31,7 @@ Ci sono dei casi in cui si desidera usare i moduli contenuti in **altri plugin**
 
 Stesse esempio di sopra ma con il modulo `sum` contenuto in un altro plugin:
 ```javascript
-// File your_plugin/modules/sum/index.js
+// File his_plugin/modules/sum/index.js
 exports.main = function ( a, b ) {
   return a + b;
 }
@@ -41,8 +41,11 @@ exports.main = function ( a, b ) {
 // File my_plugin/scripts/myscript.js
 function stampaSomma() {
   const socket = require( "./socket_plugin" );
-  socket.run( "https://github.com/your_organization/your_plugin::sum", [ 3, 4 ], function ( res ) {
-    console.log( res ) // 7
+  socket.run( 
+    "https://github.com/his_organization/his_plugin::sum", 
+    [ 3, 4 ], 
+    function ( res ) {
+      console.log( res ) // 7
   });
 }
 ```
