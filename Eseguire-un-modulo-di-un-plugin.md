@@ -3,5 +3,50 @@ Abbiamo visto [come creare un modulo](https://github.com/BugBusterSWE/Chronos/wi
 ## Usare il .run()
 **SocketPlugin** è un modulo di Chronos per eseguire i moduli e catturare il risultato per i vostri scopi.
 I parametri richiesti sono i seguenti:
-* `nameModule` -
-nome del modulo in formato **esteso** o **compatto
+* `nameModule` - nome del modulo
+* `args` - array contenente i parametri da passare al modulo invocato
+* `callback` - funzione da eseguire con il risultato del modulo
+
+Esempio:
+```javascript
+// File my_plugin/modules/sum/index.js
+exports.main = function ( a, b ) {
+  return a + b;
+}
+```
+
+```javascript
+// File my_plugin/scripts/myscript.js
+function stampaSomma() {
+  const socket = require( "./socket_plugin" );
+  socket.run( "sum", [ 3, 4 ], function ( res ) {
+    console.log( res ) // 7
+  });
+}
+```
+
+Per invocare un modulo è stato sufficiente scrivere il proprio nome.
+
+Ci sono dei casi in cui si desidera usare i moduli contenuti in **altri plugin**. In queste circostanze è necessario usare la sintassi **estesa** della forma `PLUGIN::MODULE` dove `PLUGIN` è l'indirizzo ssh o https del plugin e `MODULE` è il nome del modulo.
+
+Stesse esempio di sopra ma con il modulo `sum` contenuto in un altro plugin:
+```javascript
+// File your_plugin/modules/sum/index.js
+exports.main = function ( a, b ) {
+  return a + b;
+}
+```
+
+```javascript
+// File my_plugin/scripts/myscript.js
+function stampaSomma() {
+  const socket = require( "./socket_plugin" );
+  socket.run( "https://github.com/your_organization/your_plugin::sum", [ 3, 4 ], function ( res ) {
+    console.log( res ) // 7
+  });
+}
+```
+
+È possibile usare la sintassi estesa anche per riferirsi ai moduli del proprio plugin ma la **sconsigliamo** perchè porta una eccessiva verbosità.
+
+
