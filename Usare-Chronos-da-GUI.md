@@ -10,6 +10,7 @@ Ora, selezionate quale operazione voleve eseguire e attendete finchè l'applicaz
 
  
 ### I miei plugin
-Per usare i vostri plugin scaricati, semplicemente premete sul bottone **Installed plugins** al centro della schermata. Sotto apparirà la lista del plugin che avete installato. 
+Per usare i vostri plugin scaricati, semplicemente premete sul bottone **Installed plugins** al centro della schermata. Sotto apparirà la lista del plugin che avete installato.
+
 Per eseguirne uno cliccate sulla scritta, **non** in grassetto, e vedrete che la lista verrà sostituita con l'interfaccia offerta dal plugin.  
 
