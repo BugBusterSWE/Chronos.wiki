@@ -6,7 +6,7 @@ Inoltre, a differenza di altri script, i moduli possono essere lanciati senza l'
 Una buona pratica quindi è di pensare con **attenzione** cosa può essere un modulo e i parametri per interfacciarsi con l'utilizzatore.
 
 ### Creare un modulo
-Come si è potuto notare nella pagina [Struttura](https://github.com/BugBusterSWE/Chronos/wiki/Struttura-di-un-plugin) in ogni plugin è presente la cartella **modules** dove vengono inseriti ogni modulo creato.
+Come si è potuto notare nella pagina [Struttura](https://github.com/BugBusterSWE/Chronos/wiki/Struttura-di-un-plugin) in ogni plugin è presente la cartella **modules** dove devono essere inseriti i moduli creati.
 
 Per prima cosa date un nome al vostro modulo creando una **cartella** con il nome che volete dargli.
 
