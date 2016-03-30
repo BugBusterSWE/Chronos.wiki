@@ -3,7 +3,7 @@ Questa è il Wiki, qui potrai trovare quello che cerchi.
 **Installazione**
 * [Procedura guidata](https://github.com/BugBusterSWE/Chronos/wiki/Procedura-guidata)
 
-**Come usare Chronos:**
+**Come usare Chronos**
 * [Da terminale](https://github.com/BugBusterSWE/Chronos/wiki/Usare-Chronos-da-Terminale)
 * [Da GUI](https://github.com/BugBusterSWE/Chronos/wiki/Usare-Chronos-da-GUI) 
 
