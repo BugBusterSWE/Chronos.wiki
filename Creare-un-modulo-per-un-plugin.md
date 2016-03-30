@@ -1,11 +1,11 @@
-### Avvertenze
+## Avvertenze
 Ogni modulo è da considerare come un programma a sestante in quanto sono viste come unità logiche distinte senza nessuna relazione con il plugin.
 
 Inoltre, a differenza di altri script, i moduli possono essere lanciati senza l'uso della GUI in modo da massimizzare il riuso del codice. Queste ne consegue che i moduli non possono in alcun modo manipolare o riferirsi ad elementi della grafica.
 
 Una buona pratica quindi è di pensare con **attenzione** cosa può essere un modulo e i parametri per interfacciarsi con l'utilizzatore.
 
-### Creare un modulo
+## Creare un modulo
 Come si è potuto notare nella pagina [Struttura](https://github.com/BugBusterSWE/Chronos/wiki/Struttura-di-un-plugin) in ogni plugin è presente la cartella **modules** dove devono essere inseriti i moduli creati.
 
 Per prima cosa date un nome al vostro modulo creando una **cartella** con il nome che volete dargli.
