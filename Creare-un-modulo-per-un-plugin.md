@@ -1,6 +1,6 @@
 In questa sezione mostreremo come si costruisce un modulo e la differenza con uno script dell'interfaccia.
 
-## Creare un modulo
+## Il main di un modulo
 Come si è potuto notare nella pagina [Struttura](https://github.com/BugBusterSWE/Chronos/wiki/Struttura-di-un-plugin) in ogni plugin è presente la cartella **modules** dove devono essere inseriti i moduli creati.
 
 Per prima cosa date un nome al vostro modulo creando una **cartella** con il nome che volete dargli.
