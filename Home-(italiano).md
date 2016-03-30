@@ -9,7 +9,7 @@ Questa è il Wiki, qui potrai trovare quello che cerchi.
 
 **Come creare un plugin**
 * [Creare un modulo](https://github.com/BugBusterSWE/Chronos/wiki/Creare-un-modulo-per-plugin)
-* [Creare l'interfaccia](https://github.com/BugBusterSWE/Chronos/wiki/Creare-l'-interfaccia-del-plugin)
+* [Creare l'interfaccia](https://github.com/BugBusterSWE/Chronos/wiki/Creare-l'interfaccia-del-plugin)
 * [Eseguire i moduli](https://github.com/BugBusterSWE/Chronos/wiki/Eseguire-un-modulo-di-un-plugin)
 
 **Come collaborare:**
